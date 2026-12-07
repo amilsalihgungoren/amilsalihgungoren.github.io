@@ -413,12 +413,12 @@ const portfolioData = {
       {
         "id": "t-14",
         "author": "Jules Payot",
-        "title": "Ahlâk Vazîfe-i Şahsiyye ve İçtimâiyye Fennidir",
-        "turkishTitle": "(Bireysel ve Toplumsal Bir Vazife Olarak Ahlak İlmi) (Tercüme: Mahmud Celâleddin Paşa / Transkript: Amil Salih Güngören)",
+        "title": "Okulda Ahlâk Eğitimi",
+        "turkishTitle": "Bireysel ve Toplumsal Bir Vazife Olarak Ahlâk İlmi (Tercüme: Mahmud Celâleddin Paşa / Yayına Hazırlayan: Amil Salih Güngören)",
         "publisher": "Büyüyenay Yayınları",
         "year": "2026",
-        "role": "Transkripsiyon & Edisyon",
-        "coverImage": null,
+        "role": "Yayına Hazırlama",
+        "coverImage": "assets/images/covers/Okulda Ahlâk Eğitimi.jpg",
         "coverTheme": "purple",
         "description": "Elinizdeki bu kıymetli eser, Üçüncü Fransız Cumhuriyeti döneminin en önemli pedagog ve filozoflarından Jules Payot’un özgün tefekkür ve gözlemlerinin bir semeresi olarak kaleme aldığı La Morale à l'École (Okulda Ahlak) isimli eserin, Osmanlı bürokrasisinde önemli görevler ifa etmiş devlet adamı, tarihçi ve sanatkâr Mahmud Celâleddin Paşa tarafından dilimize kazandırılmış mühim bir tercümesidir. Mütercim tarafından Ahlâk Vazîfe-i Şahsiyye ve İçtimâiyye Fennidir başlığıyla isimlendirilen bu eser; Batı’nın seküler ve rasyonel pedagoji birikimini, Doğu’nun irfan ve ahlak süzgecinden geçirerek sunan müstesna bir “uyarlama-çeviri” örneğidir.\n\nFransızca orijinal metinle Paşa’nın tercümesi mukayese edildiğinde kitabın motamot bir çeviri olmadığı, kültürel adaptasyon hüviyetini de taşıdığı açıkça görülmektedir. Nitekim Paşa, Fransız kültürünü yansıtan bu pedagojik el kitabını Müslüman coğrafyasına aktarırken kadim ahlak literatürümüzün kodlarına uyarlamış; klasik Osmanlı nesrine has ağırbaşlı, asil ve tok üslubuyla metne estetik bir derinlik katmıştır. Üçüncü Cumhuriyet’in kilise karşıtı seküler ikliminde serdedilmiş olan bu fikirleri İslam toplumuna sunarken teolojik, ahlaki ve kültürel bir zemin inşa etmiştir.",
         "kunye": {

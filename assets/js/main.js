@@ -33,6 +33,17 @@
           }
         }
 
+        // Okulda Ahlâk Eğitimi (t-14) kapak ve künye güncellemesi
+        if (customData.translations && customData.translations.published) {
+          const payot = customData.translations.published.find(t => t.id === 't-14');
+          if (payot && (!payot.coverImage || payot.title === 'Ahlâk Vazîfe-i Şahsiyye ve İçtimâiyye Fennidir')) {
+            payot.title = 'Okulda Ahlâk Eğitimi';
+            payot.turkishTitle = 'Bireysel ve Toplumsal Bir Vazife Olarak Ahlâk İlmi (Tercüme: Mahmud Celâleddin Paşa / Yayına Hazırlayan: Amil Salih Güngören)';
+            payot.role = 'Yayına Hazırlama';
+            payot.coverImage = 'assets/images/covers/Okulda Ahlâk Eğitimi.jpg';
+          }
+        }
+
         window.portfolioData = customData;
       } else {
         console.warn('LocalStorage verisi boş veya eksik tespit edildi; orijinal data.js baz alınıyor.');

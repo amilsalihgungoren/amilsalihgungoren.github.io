@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>Yönetim Stüdyosu | Amil Salih Güngören Portfolyo & Dijital Arşiv</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
+  <link rel="apple-touch-icon" href="assets/images/profile.jpg">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -1073,6 +1075,17 @@
               const mecelle = parsed.editions.find(e => e.id === 'e-3' || (e.title && e.title.includes('Mecelle')));
               if (mecelle && mecelle.coverImage && mecelle.coverImage.includes('mecelle.jpeg')) {
                 mecelle.coverImage = 'assets/images/covers/Mecelle.jpeg';
+                localStorage.setItem('amil_salih_portfolio_data', JSON.stringify(parsed));
+              }
+            }
+            // Okulda Ahlâk Eğitimi (t-14) kapak ve künye güncellemesi
+            if (parsed.translations && parsed.translations.published) {
+              const payot = parsed.translations.published.find(t => t.id === 't-14');
+              if (payot && (!payot.coverImage || payot.title === 'Ahlâk Vazîfe-i Şahsiyye ve İçtimâiyye Fennidir')) {
+                payot.title = 'Okulda Ahlâk Eğitimi';
+                payot.turkishTitle = 'Bireysel ve Toplumsal Bir Vazife Olarak Ahlâk İlmi (Tercüme: Mahmud Celâleddin Paşa / Yayına Hazırlayan: Amil Salih Güngören)';
+                payot.role = 'Yayına Hazırlama';
+                payot.coverImage = 'assets/images/covers/Okulda Ahlâk Eğitimi.jpg';
                 localStorage.setItem('amil_salih_portfolio_data', JSON.stringify(parsed));
               }
             }
